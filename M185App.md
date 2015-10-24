@@ -1,5 +1,9 @@
+#Clock und Timing
 * internes Timing ca. 0,25ms (wie MidiPal oder Cirklon)
 * Clock source
    * intern
-   * Midi Clock
-   * Clock input (DIN Sync)
+   * extern Midi Clock
+   * extern Clock input (DIN Sync)
+* bei externer Clock source kann ein Teiler/Vervielfacher gewählt werden (Teiler 1..16, Vielfache 1..8)
+
+
