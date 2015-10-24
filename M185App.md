@@ -1,4 +1,4 @@
-#Clock und Timing
+###Clock und Timing
 * internes Timing ca. 0,25ms (wie MidiPal oder Cirklon)
 * Clock source
    * intern
