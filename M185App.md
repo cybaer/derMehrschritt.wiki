@@ -7,4 +7,11 @@
 * bei externer Clock source kann ein Teiler/Vervielfacher gewählt werden (Teiler 1..16, Vielfache 1..8)
 * Swing oder Humanizing soll möglich sein --> intern ein deutlich höherer Zähltakt
 
-
+###Funktion
+* 1. Reihe - Tonhöhe
+   * Ausgabe als Midi-Note und über CV-Ausgang (Volt/Okt oder Hz/Volt)
+* 2. Reihe - Gate Mode
+   * Gate off - Pause
+   * Single Gate - eine Note für den ersten Clock pulse, für alle weiteren Clocks Pause
+   * Multiple Gate - Note für jeden Clock
+   * Gate hold - eine lange Note über alle Clocks
