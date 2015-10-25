@@ -7,7 +7,7 @@
 * bei externer Clock source kann ein Teiler/Vervielfacher gewählt werden (Teiler 1..16, Vielfache 1..8)
 * Swing oder Humanizing soll möglich sein --> intern ein deutlich höherer Zähltakt
 
-###Funktion
+###Funktion der Tasten
 * 1. Reihe - Tonhöhe
    * Ausgabe als Midi-Note und über CV-Ausgang (Volt/Okt oder Hz/Volt)
 * 2. Reihe - Gate Mode
@@ -15,3 +15,12 @@
    * Single Gate - eine Note für den ersten Clock pulse, für alle weiteren Clocks Pause
    * Multiple Gate - Note für jeden Clock
    * Gate hold - eine lange Note über alle Clocks
+* 3. Reihe - Stage Count
+   * Anzahl der Wiederholungen für diesen Step (1..8, warum nicht auch mehr)
+* 4. Reihe
+   * Live Bedienung: 1. Start  2. Reset  3. Step nach links  4. Step nach rechts
+   * Einstellungen (auch für Live)
+      * 1. Tempo
+      * 2. Notenlänge
+      * 3. Step-Modus - Vorwärts, Rückwärts, Ping-Pong, Zufällig
+      * 4. ?? 
