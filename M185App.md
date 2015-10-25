@@ -13,13 +13,13 @@
 * 2. Reihe - Gate Mode
    * Gate off - Pause
    * Single Gate - eine Note für den ersten Clock pulse, für alle weiteren Clocks Pause
-   * Multiple Gate - Note für jeden Clock
+   * Multiple Gate - eine Note für jeden Clock
    * Gate hold - eine lange Note über alle Clocks
 * 3. Reihe - Stage Count
    * Anzahl der Wiederholungen für diesen Step (1..8, warum nicht auch mehr)
 * 4. Reihe
    * Live Bedienung
-      * 1. Start
+      * 1. Start/Stop
       * 2. Reset 
       * 3. Step nach links (oder zurück, entgegen Step-Modus Richtung) 
       * 4. Step nach rechts (oder vorwärts, s.o.)
