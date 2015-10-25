@@ -18,7 +18,11 @@
 * 3. Reihe - Stage Count
    * Anzahl der Wiederholungen für diesen Step (1..8, warum nicht auch mehr)
 * 4. Reihe
-   * Live Bedienung: 1. Start  2. Reset  3. Step nach links  4. Step nach rechts
+   * Live Bedienung
+      * 1. Start
+      * 2. Reset 
+      * 3. Step nach links (oder zurück, entgegen Step-Modus Richtung) 
+      * 4. Step nach rechts (oder vorwärts, s.o.)
    * Einstellungen (auch für Live)
       * 1. Tempo
       * 2. Notenlänge
