@@ -9,7 +9,7 @@
 
 ###Funktion der Tasten
 * 1. Reihe - Tonhöhe
-   * Ausgabe als Midi-Note und über CV-Ausgang (Volt/Okt oder Hz/Volt)
+   * Ausgabe als Midi-Note und über CV-Ausgang (Volt/Okt oder Hz/Volt) ==> [Kalibrierung](../issues/4)
 * 2. Reihe - Gate Mode
    * Gate off - Pause
    * Single Gate - eine Note für den ersten Clock pulse, für alle weiteren Clocks Pause
