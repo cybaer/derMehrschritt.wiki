@@ -8,6 +8,7 @@
 * Swing oder Humanizing soll möglich sein --> intern ein deutlich höherer Zähltakt
 
 ###Funktion der Tasten
+alle Einstellparametr werden durch Drücken des zugehörigen Tasters und gleichzeitigen drehen am Encoder eingestellt
 * 1. Reihe - Tonhöhe
    * Ausgabe als Midi-Note und über CV-Ausgang (Volt/Okt oder Hz/Volt) ==> [Kalibrierung](../issues/4)
 * 2. Reihe - Gate Mode
@@ -18,7 +19,7 @@
 * 3. Reihe - Stage Count
    * Anzahl der Wiederholungen für diesen Step (1..8, warum nicht auch mehr)
 * 4. Reihe
-   * Live Bedienung
+   * Live Bedienung (direkte Tastfunktion, also ohne Encoder)
       * 1. Start/Stop
       * 2. Reset 
       * 3. Step nach links (oder zurück, entgegen Step-Modus Richtung) 
