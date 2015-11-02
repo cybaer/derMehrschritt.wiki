@@ -8,7 +8,8 @@
 * Swing oder Humanizing soll möglich sein --> intern ein deutlich höherer Zähltakt
 
 ###Funktion der Tasten
-alle Einstellparameter werden durch drücken des zugehörigen Tasters und gleichzeitigem drehen am Encoder eingestellt
+* alle Einstellparameter werden durch drücken des zugehörigen Tasters und gleichzeitigem drehen am Encoder eingestellt
+* drehen am Encoder, ohne gedrückter Taste, scrollt durch die Steps (1..4 --> 5..8 usw.)
 * 1. Reihe - Tonhöhe
    * Ausgabe als Midi-Note und über CV-Ausgang (Volt/Okt oder Hz/Volt) ==> [Kalibrierung](../issues/4)
 * 2. Reihe - Gate Mode
