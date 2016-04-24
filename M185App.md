@@ -20,12 +20,12 @@
 * 3. Reihe - Stage Count
    * Anzahl der Wiederholungen für diesen Step (1..8, warum nicht auch mehr)
 * 4. Reihe
-   * zwei Modi: Live und Edit, Umschaltung mit Super-Taste (Taste 17)
+   * zwei Modi: [Live] und Edit, Umschaltung mit Super-Taste (Taste 17)
    * Live Bedienung (direkte Tastfunktion, also ohne Encoder)
       * 1. Start/Stop
       * 2. Reset 
       * 3. [Step](Step) nach links (oder zurück, entgegen Step-Modus Richtung) 
-      * 4. Step nach rechts (oder vorwärts, s.o.)
+      * 4. [Step](Step) nach rechts (oder vorwärts, s.o.)
    * Editier-Modus (auch für Live, der Sequencer läuft weiter!)
       * 1. Tempo (interne Clock)
       * 2. Notenlänge
