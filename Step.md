@@ -1,0 +1,1 @@
+bei jedem Hand-Step wird der Step normal gespielt (Midi-Note, CV/Gate)
