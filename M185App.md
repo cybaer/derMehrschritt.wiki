@@ -20,13 +20,14 @@
 * 3. Reihe - Stage Count
    * Anzahl der Wiederholungen für diesen Step (1..8, warum nicht auch mehr)
 * 4. Reihe
+   * zwei Modi: Live und Edit
    * Live Bedienung (direkte Tastfunktion, also ohne Encoder)
       * 1. Start/Stop
       * 2. Reset 
       * 3. Step nach links (oder zurück, entgegen Step-Modus Richtung) 
       * 4. Step nach rechts (oder vorwärts, s.o.)
-   * Einstellungen (auch für Live)
-      * 1. Tempo
+   * Editier-Modus (auch für Live, der Sequencer läuft weiter!)
+      * 1. Tempo (interne Clock)
       * 2. Notenlänge
       * 3. Step-Modus - Vorwärts, Rückwärts, Ping-Pong, Zufällig
-      * 4. ?? 
+      * 4. Anzahl Steps (4, 8, 11, ...)
