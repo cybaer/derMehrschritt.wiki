@@ -24,7 +24,7 @@
    * Live Bedienung (direkte Tastfunktion, also ohne Encoder)
       * 1. Start/Stop
       * 2. Reset 
-      * 3. Step nach links (oder zurück, entgegen Step-Modus Richtung) 
+      * 3. [Step](Step) nach links (oder zurück, entgegen Step-Modus Richtung) 
       * 4. Step nach rechts (oder vorwärts, s.o.)
    * Editier-Modus (auch für Live, der Sequencer läuft weiter!)
       * 1. Tempo (interne Clock)
