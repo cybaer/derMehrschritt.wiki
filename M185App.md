@@ -20,7 +20,7 @@
 * 3. Reihe - Stage Count
    * Anzahl der Wiederholungen für diesen Step (1..8, warum nicht auch mehr)
 * 4. Reihe
-   * zwei Modi: [Live] und Edit, Umschaltung mit Super-Taste (Taste 17)
+   * zwei Modi: [Live](Live) und [Edit](Edit), Umschaltung mit Super-Taste (Taste 17)
    * Live Bedienung (direkte Tastfunktion, also ohne Encoder)
       * 1. Start/Stop
       * 2. Reset 
