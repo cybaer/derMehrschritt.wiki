@@ -31,3 +31,4 @@
       * 2. Notenlänge
       * 3. Step-Modus - Vorwärts, Rückwärts, Ping-Pong, Zufällig
       * 4. Anzahl Steps (4, 8, 11, ...)
+alle [Parameter](M185_Parameter)
