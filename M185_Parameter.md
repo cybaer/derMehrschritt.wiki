@@ -10,6 +10,7 @@
 * Anzahl Steps
 
 ### Clock (generelle Parameter)
+* Takt (BPM)
 * Faktor
 * Teiler
 * Taktquelle (Midi, Din, lokal)
