@@ -10,3 +10,6 @@
     * Taster gedrückt halten und gleichzeitig den Encoder drehen
     * 1 ... 23 Clocks (bei 24 ppqn)
 * Step-Editier-Sicht
+  * jede Taster-Reihe entspricht einem Track
+  * aktive Steps leuchten
+  * durch Tastendruck werden Steps aktiviert bzw. deaktiviert
