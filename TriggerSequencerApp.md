@@ -1,4 +1,10 @@
-
+* Eingänge
+  * Din1: Clock
+  * Din2: Start/Stopp
+* Ausgänge
+  * Dout1: Clock nach Teiler
+  * Trigger1..4: Trigger bzw. Gate pro Track
+  * (Analog1..2: Notenwert für 2 gewählte Tracks)
 * während der Sequencer läuft, kann alles editiert werden
 * 2 Sichten, über Super-Taste umschaltbar
 * Bedien/Live-Sicht
@@ -6,7 +12,9 @@
   * Reset (4. Reihe 2. Taster)
   * BPM (3. Reihe 1. Taster)
     * Taster gedrückt halten und gleichzeitig den Encoder drehen
-    * Midi, Clock-Input (Din1), 30 ... 300 BPM   
+    * Midi, Clock-Input (Din1), 30 ... 300 BPM
+  * Teiler bzw Vielfaches (3. Reihe 2. Taster)
+    * 6,4,3,2,1,1/2,1/3,1/4,1/6,1/8,1/12,1/16,1/24  
   * Track-Länge (3. Spalte, je Track einen Taster)
     * Taste gedrückt halten und gleichzeitig den Encoder drehen
     * Track-Länge von 1 ... 32 (oder mehr) Steps
