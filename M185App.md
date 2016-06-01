@@ -11,7 +11,7 @@
 * alle Einstellparameter werden durch drücken des zugehörigen Tasters und gleichzeitigem drehen am Encoder eingestellt
 * drehen am Encoder, ohne gedrückter Taste, scrollt durch die Steps (1..4 --> 5..8 usw.)
 * 1. Reihe - Tonhöhe
-   * Ausgabe als Midi-Note und über CV-Ausgang (Volt/Okt oder Hz/Volt) ==> [Kalibrierung](../issues/4)
+   * Ausgabe als Midi-Note und über CV-Ausgang (Volt/Okt oder Hz/Volt) ==> [Kalibrierung](../issues/5)
 * 2. Reihe - Gate Mode
    * Gate off - Pause
    * Single Gate - eine Note für den ersten Clock pulse, für alle weiteren Clocks Pause
