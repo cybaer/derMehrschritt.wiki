@@ -25,8 +25,9 @@
     * Step-Länge für alle Tracks gleichzeitig verstellen: gleichzeitig Taster in 1. und in 4. Reihe gedrückt halten
 * Step-Editier-Sicht
   * jede Taster-Reihe entspricht einem Track
-  * aktive Steps leuchten
+  * aktivierte Steps leuchten grün, nichtaktivierte leuchten nicht
   * durch Tastendruck werden Steps aktiviert bzw. deaktiviert
   * sichtbar sind 4 Steps aller Tracks
   * durch Drehen am Encoder wird mit jedem Klick zu den nächsten bzw. vorigen 4 Steps weiter geschaltet
-  * nur bnutzte Steps (siehe oben: Track-Länge) lassen sich aktivieren
+  * nur bnutzte Steps (siehe oben: Track-Länge) lassen sich aktivieren 
+  * unbenutzte Steps leuchten rot
