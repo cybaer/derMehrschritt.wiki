@@ -9,7 +9,12 @@
 
 ###Funktion der Tasten
 * alle Einstellparameter werden durch drücken des zugehörigen Tasters und gleichzeitigem drehen am Encoder eingestellt
-* drehen am Encoder, ohne gedrückter Taste, scrollt durch die Steps (1..4 --> 5..8 usw.)
+   * vielleicht besser: Einhandbedienung
+   * Taste drücken --> blinken, dann kann der Wert mit dem Encoder verändert werden
+   * dieselbe Taste wieder drücken beendet den Einstellmodus (Encoder scrollt jetzt wieder durch die Steps)
+   * wird eine andere Taste gedrückt, kann deren Wert verändert werden
+   * wird für eine längere Zeit nichts verstellt (z.B. 10s), beendet sich der Einstellmodus automatisch
+* drehen am Encoder, ohne gedrückter Taste oder aktivem Einstellmode, scrollt durch die Steps (1..4 --> 5..8 usw.)
 * 1. Reihe - Tonhöhe
    * Ausgabe als Midi-Note und über CV-Ausgang (Volt/Okt oder Hz/Volt) ==> [Kalibrierung](../issues/5)
 * 2. Reihe - Gate Mode
